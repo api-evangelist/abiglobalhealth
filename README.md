@@ -96,20 +96,20 @@ Model Context Protocol servers that expose the API to agents.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Abiglobalhealth Authentication](https://apis.io/security/abiglobalhealth/abiglobalhealth-authentication/)
-- [Abiglobalhealth Domain Security](https://apis.io/security/abiglobalhealth/abiglobalhealth-domain-security/)
+- [Abi Global Health Authentication](https://apis.io/security/abiglobalhealth/abiglobalhealth-authentication/)
+- [Abi Global Health Domain Security](https://apis.io/security/abiglobalhealth/abiglobalhealth-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Abiglobalhealth Plans Pricing](https://apis.io/plans/abiglobalhealth/abiglobalhealth-plans-pricing/)
+- [Abi Global Health Plans Pricing](https://apis.io/plans/abiglobalhealth/abiglobalhealth-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Abiglobalhealth Rate Limits](https://apis.io/rate-limits/abiglobalhealth/abiglobalhealth-rate-limits/)
+- [Abi Global Health Rate Limits](https://apis.io/rate-limits/abiglobalhealth/abiglobalhealth-rate-limits/)
 
 ## Where to find this API
 
@@ -126,18 +126,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 37.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.3** — thin · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
 | Contract quality | 39.0 |
 | Contract governance | 33.3 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 31.6 |
+| Access clarity | 29.8 |
 
-**Agent readiness 28.1** — agent-aware
+**Agent readiness 27.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -160,8 +160,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 23.5** — Health
+**Regulatory alignment 19.1** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/abiglobalhealth/](https://apis.io/providers/abiglobalhealth/).
 
